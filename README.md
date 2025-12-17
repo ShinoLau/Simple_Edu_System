@@ -87,22 +87,10 @@ Edu_System/
 - **CSS3** - 现代化样式
 
 ## 安装和运行
-
-### 后端设置
-
 ```bash
-cd backend
+cd D:\WorkSpace\Code\Edu_System
 npm install
-npm start
-```
-
-后端服务将在 `http://localhost:3001` 启动
-
-### 前端设置
-
-```bash
-cd frontend
-npm install
+npm run install:all   # 如果之前没跑过，先跑一次
 npm start
 ```
 
